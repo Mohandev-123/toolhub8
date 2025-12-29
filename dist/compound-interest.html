@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compound Interest Calculator - FIRE & Wealth Planning</title>
+    <meta name="description"
+        content="Visualize how your money grows over time. The best Compound Interest Calculator for FIRE planning. See the magic of interest on interest." />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FinancialProduct",
+      "name": "Compound Interest Calculator",
+      "description": "Calculate investment growth over time.",
+      "brand": {
+        "@type": "Brand",
+        "name": "FinCalc Hub"
+      }
+    }
+    </script>
+  <script type="module" crossorigin src="/assets/compound-CReibqYd.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/main-BQjwkmKI.js">
+  <link rel="modulepreload" crossorigin href="/assets/auto-sRkgK8jz.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-DLeZHb4R.css">
+</head>
+
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2">
+                <div
+                    class="w-8 h-8 bg-primary-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                    F</div>
+                <span class="font-bold text-xl tracking-tight text-slate-800">FinCalc<span
+                        class="text-primary-600">Hub</span></span>
+            </a>
+            <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+                <a href="/mortgage-calculator.html" class="hover:text-primary-600 transition-colors">Mortgage</a>
+                <a href="/crypto-tax-calculator.html" class="hover:text-primary-600 transition-colors">Crypto Tax</a>
+                <a href="/compound-interest.html" class="text-primary-600">Compound Interest</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-8 md:py-12">
+        <div class="grid lg:grid-cols-12 gap-8">
+
+            <!-- Calculator -->
+            <div class="lg:col-span-8">
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+                    <h1 class="text-3xl font-bold text-slate-900 mb-2">Compound Interest Calculator</h1>
+                    <p class="text-slate-500 mb-8">See how small contributions grow into massive wealth over time.</p>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Inputs -->
+                        <div class="space-y-6">
+                            <div class="input-group">
+                                <label for="initialInvest">Initial Investment ($)</label>
+                                <input type="number" id="initialInvest" value="1000" placeholder="1000">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="monthlyContrib">Monthly Contribution ($)</label>
+                                <input type="number" id="monthlyContrib" value="500" placeholder="500">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="interestRate">Annual Return (%)</label>
+                                <input type="number" id="interestRate" value="8" step="0.1" placeholder="8">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="years">Time Period (Years)</label>
+                                <input type="number" id="years" value="20" placeholder="20">
+                            </div>
+                        </div>
+
+                        <!-- Results -->
+                        <div class="bg-slate-50 rounded-xl p-6 flex flex-col justify-between">
+                            <div class="text-center mb-6">
+                                <div class="text-sm text-slate-500 font-medium uppercase tracking-wide mb-1">Future
+                                    Value</div>
+                                <div class="text-4xl font-extrabold text-emerald-600" id="futureValue">$0.00</div>
+                            </div>
+
+                            <div class="space-y-3 text-sm mb-6">
+                                <div class="flex justify-between p-2 border-b border-slate-200">
+                                    <span class="text-slate-600">Total Contributions</span>
+                                    <span class="font-medium text-slate-900" id="totalContrib">$0.00</span>
+                                </div>
+                                <div class="flex justify-between p-2">
+                                    <span class="text-slate-600">Total Interest Earned</span>
+                                    <span class="font-medium text-green-600 font-bold" id="totalInterest">$0.00</span>
+                                </div>
+                            </div>
+
+                            <div class="chart-container" style="height: 200px;">
+                                <canvas id="compoundChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educational Content -->
+                <article class="mt-12 prose prose-slate max-w-none">
+                    <h2 class="text-2xl font-bold text-slate-900">How Compound Interest Builds Wealth Faster Than Salary
+                    </h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Albert Einstein reportedly called compound interest the "eighth wonder of the world." It is the
+                        process where you earn interest not only on your initial principal but also on the accumulated
+                        interest from previous periods. This snowball effect is the key to the FIRE (Financial
+                        Independence, Retire Early) movement.
+                    </p>
+
+                    <h3>The Rule of 72</h3>
+                    <p>
+                        A quick way to estimate how long it takes to double your money is the Rule of 72. Divide 72 by
+                        your annual return rate.
+                        <br>
+                        <em>Example:</em> At an 8% return, your money doubles every 9 years (72 / 8 = 9).
+                    </p>
+
+                    <h3>Salary vs. Investment Returns</h3>
+                    <p>
+                        Your salary grows linearly (raises, promotions), but investments grow exponentially.
+                    <ul class="list-disc pl-5">
+                        <li><strong>Year 1:</strong> You save $10,000. Interest (8%) = $800.</li>
+                        <li><strong>Year 10:</strong> Your balance is much higher, and the interest estimates alone
+                            might exceed your monthly savings contribution.</li>
+                        <li><strong>Year 20:</strong> The interest earned often surpasses your annual salary. This is
+                            the "crossover point" of financial independence.</li>
+                    </ul>
+                    </p>
+
+                    <div class="bg-emerald-50 p-6 rounded-lg my-8 border-l-4 border-emerald-500">
+                        <h4 class="text-emerald-900 font-bold mt-0">Start Early</h4>
+                        <p class="text-emerald-800 mb-0">
+                            Time is the most powerful variable in the formula. Investing $500/month starting at age 25
+                            yields significantly more than investing $1,000/month starting at age 45, despite
+                            contributing less total capital.
+                        </p>
+                    </div>
+
+                    <h3>FAQ: Building Wealth</h3>
+                    <div class="space-y-4 not-prose">
+                        <details class="group bg-white border border-slate-200 rounded-lg">
+                            <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4">
+                                <span>What is a realistic annual return?</span>
+                                <span class="transition group-open:rotate-180">
+                                    <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2"
+                                        viewBox="0 0 24 24">
+                                        <path d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </summary>
+                            <div class="text-slate-600 px-4 pb-4">
+                                The S&P 500 has historically returned about 10% annually before inflation (7% after
+                                inflation) over long periods.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Sidebar -->
+            <aside class="lg:col-span-4 space-y-8">
+                <!-- Ad Unit -->
+                <div
+                    class="w-full h-64 bg-slate-100 rounded-xl flex items-center justify-center border-2 border-dashed border-slate-300 text-slate-400">
+                    AdSense Sidebar Ad
+                </div>
+
+                <div class="bg-emerald-800 rounded-xl p-6 text-white text-center shadow-lg">
+                    <h3 class="text-xl font-bold mb-2">Start Investing</h3>
+                    <p class="text-emerald-100 mb-6 text-sm">Open a brokerage account today and let compound interest
+                        work for you.</p>
+                    <a href="#"
+                        class="block w-full py-3 bg-white text-emerald-900 font-bold rounded-lg hover:bg-emerald-50 transition-colors">
+                        Best Brokerages 2025
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="bg-slate-900 text-slate-300 py-12 mt-12">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-sm text-slate-500">&copy; 2025 FinCalc Hub.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

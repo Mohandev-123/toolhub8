@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mortgage Calculator 2025 - Estimate Monthly EMI & Interest</title>
+    <meta name="description"
+        content="Free Mortgage Calculator with extra payments option. Calculate your monthly EMI, total interest, and see how much you can save by paying off your loan early." />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FinancialProduct",
+      "name": "Mortgage Calculator",
+      "description": "A free tool to calculate mortgage payments, interest, and amortization.",
+      "brand": {
+        "@type": "Brand",
+        "name": "FinCalc Hub"
+      }
+    }
+    </script>
+  <script type="module" crossorigin src="/assets/mortgage-DmDqy3-o.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/main-BQjwkmKI.js">
+  <link rel="modulepreload" crossorigin href="/assets/auto-sRkgK8jz.js">
+  <link rel="stylesheet" crossorigin href="/assets/main-DLeZHb4R.css">
+</head>
+
+<body class="bg-slate-50 font-sans text-slate-900">
+
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2">
+                <div
+                    class="w-8 h-8 bg-primary-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                    F</div>
+                <span class="font-bold text-xl tracking-tight text-slate-800">FinCalc<span
+                        class="text-primary-600">Hub</span></span>
+            </a>
+            <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+                <a href="/mortgage-calculator.html" class="text-primary-600">Mortgage</a>
+                <a href="/crypto-tax-calculator.html" class="hover:text-primary-600 transition-colors">Crypto Tax</a>
+                <a href="/compound-interest.html" class="hover:text-primary-600 transition-colors">Compound Interest</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container mx-auto px-4 py-8 md:py-12">
+        <div class="grid lg:grid-cols-12 gap-8">
+
+            <!-- Calculator Section (Left/Top) -->
+            <div class="lg:col-span-8">
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+                    <h1 class="text-3xl font-bold text-slate-900 mb-2">Mortgage Calculator</h1>
+                    <p class="text-slate-500 mb-8">Estimate your monthly payments and see the impact of extra payments.
+                    </p>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <!-- Inputs -->
+                        <div class="space-y-6">
+                            <div class="input-group">
+                                <label for="loanAmount">Loan Amount ($)</label>
+                                <input type="number" id="loanAmount" value="300000" placeholder="e.g. 300000">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="interestRate">Interest Rate (%)</label>
+                                <input type="number" id="interestRate" value="6.5" step="0.01" placeholder="e.g. 6.5">
+                            </div>
+
+                            <div class="input-group">
+                                <label for="loanTerm">Loan Term (Years)</label>
+                                <select id="loanTerm">
+                                    <option value="30" selected>30 Years</option>
+                                    <option value="20">20 Years</option>
+                                    <option value="15">15 Years</option>
+                                    <option value="10">10 Years</option>
+                                </select>
+                            </div>
+
+                            <div class="pt-4 border-t border-slate-100">
+                                <p class="text-sm font-medium text-slate-900 mb-4 flex items-center gap-2">
+                                    <span
+                                        class="bg-green-100 text-green-700 px-2 py-0.5 rounded text-xs">Optional</span>
+                                    Extra Payments
+                                </p>
+                                <div class="grid grid-cols-2 gap-4">
+                                    <div class="input-group">
+                                        <label for="extraMonthly">Monthly ($)</label>
+                                        <input type="number" id="extraMonthly" value="0" placeholder="0">
+                                    </div>
+                                    <div class="input-group">
+                                        <label for="extraYearly">Yearly ($)</label>
+                                        <input type="number" id="extraYearly" value="0" placeholder="0">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Results -->
+                        <div class="bg-slate-50 rounded-xl p-6 flex flex-col justify-between">
+                            <div>
+                                <div class="text-center mb-8">
+                                    <div class="text-sm text-slate-500 font-medium uppercase tracking-wide mb-1">Monthly
+                                        Payment</div>
+                                    <div class="text-4xl font-extrabold text-slate-900" id="monthlyPayment">$0.00</div>
+                                </div>
+
+                                <div class="space-y-3 text-sm">
+                                    <div class="flex justify-between p-2 border-b border-slate-200">
+                                        <span class="text-slate-600">Total Principal</span>
+                                        <span class="font-medium text-slate-900" id="resPrincipal">$300,000</span>
+                                    </div>
+                                    <div class="flex justify-between p-2 border-b border-slate-200">
+                                        <span class="text-slate-600">Total Interest</span>
+                                        <span class="font-medium text-slate-900" id="resInterest">$0.00</span>
+                                    </div>
+                                    <div class="flex justify-between p-2 pt-4">
+                                        <span class="text-slate-800 font-bold">Total Cost</span>
+                                        <span class="font-bold text-slate-900" id="resTotal">$0.00</span>
+                                    </div>
+                                </div>
+
+                                <div id="savingsBox"
+                                    class="hidden mt-6 bg-green-50 border border-green-200 rounded-lg p-4 text-center">
+                                    <p class="text-green-800 font-medium">Extra payments save you:</p>
+                                    <p class="text-green-700 font-bold text-xl" id="resSavings">$0.00</p>
+                                    <p class="text-green-600 text-xs mt-1" id="resTimeSaved">and 0 years off your loan
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="mt-8 chart-container" style="height: 200px;">
+                                <canvas id="mortgageChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Educational Content -->
+                <article class="mt-12 prose prose-slate max-w-none">
+                    <h2 class="text-2xl font-bold text-slate-900">How to Lower Your Mortgage Interest Rate in 2025</h2>
+                    <p class="text-slate-600 leading-relaxed">
+                        Buying a home is one of the biggest financial decisions you'll ever make. With interest rates
+                        fluctuating, understanding how to secure the lowest possible rate can save you tens of thousands
+                        of dollars over the life of your loan.
+                    </p>
+
+                    <h3>1. Improve Your Credit Score</h3>
+                    <p>
+                        Your credit score is the single most important factor lenders consider. A score above 760
+                        typically unlocks the best rates.
+                        To boost your score:
+                    <ul class="list-disc pl-5 space-y-2">
+                        <li>Pay down credit card balances to lower utilization below 30%.</li>
+                        <li>Avoid opening new credit lines before applying.</li>
+                        <li>Check your report for errors and dispute them immediately.</li>
+                    </ul>
+                    </p>
+
+                    <h3>2. Consider a Shorter Loan Term</h3>
+                    <p>
+                        While a 30-year fixed mortgage is standard, 15-year loans often come with significantly lower
+                        interest rates.
+                        Although your monthly payment will be higher, the total interest savings are massive. Use our
+                        <strong>mortgage calculator</strong> above to compare the difference between a 30-year and
+                        15-year term.
+                    </p>
+
+                    <h3>3. Make a Larger Down Payment</h3>
+                    <p>
+                        Lenders view borrowers with more "skin in the game" as lower risk. Putting down 20% or more not
+                        only avoids Private Mortgage Insurance (PMI) but can also qualify you for a slightly lower
+                        interest rate.
+                    </p>
+
+                    <div class="bg-blue-50 p-6 rounded-lg my-8 border-l-4 border-primary-500">
+                        <h4 class="text-blue-900 font-bold mt-0">Pro Tip: Buy Mortgage Points</h4>
+                        <p class="text-blue-800 mb-0">
+                            "Points" are fees paid directly to the lender at closing in exchange for a reduced interest
+                            rate. One point costs 1% of your mortgage amount and typically lowers the rate by 0.25%.
+                            This is a great strategy if you plan to stay in the home for a long time.
+                        </p>
+                    </div>
+
+                    <h3>FAQ: Mortgage Questions Answered</h3>
+                    <div class="space-y-4 not-prose">
+                        <details
+                            class="group bg-white border border-slate-200 rounded-lg open:ring-1 open:ring-primary-500">
+                            <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4">
+                                <span>What is a good mortgage rate in 2025?</span>
+                                <span class="transition group-open:rotate-180">
+                                    <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2"
+                                        viewBox="0 0 24 24">
+                                        <path d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </summary>
+                            <div class="text-slate-600 px-4 pb-4">
+                                Mortgage rates vary daily based on economic factors. Historically, anything below 4-5%
+                                is considered excellent, while 6-7% is average for the current decade.
+                            </div>
+                        </details>
+                        <details
+                            class="group bg-white border border-slate-200 rounded-lg open:ring-1 open:ring-primary-500">
+                            <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-4">
+                                <span>Should I payoff my mortgage early?</span>
+                                <span class="transition group-open:rotate-180">
+                                    <svg fill="none" class="w-5 h-5" stroke="currentColor" stroke-width="2"
+                                        viewBox="0 0 24 24">
+                                        <path d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </span>
+                            </summary>
+                            <div class="text-slate-600 px-4 pb-4">
+                                It depends on your interest rate. If your mortgage rate is low (e.g., 3%), you might
+                                earn more by investing extra cash in the stock market (avg 7-10% return). If your rate
+                                is high (6%+), paying it off early is a guaranteed return on investment.
+                            </div>
+                        </details>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Sidebar / Ads (Right) -->
+            <aside class="lg:col-span-4 space-y-8">
+                <!-- Sticky Widget Wrapper -->
+                <div class="sticky top-24 space-y-8">
+
+                    <!-- Ad Unit -->
+                    <div
+                        class="w-full h-64 bg-slate-100 rounded-xl flex items-center justify-center border-2 border-dashed border-slate-300 text-slate-400">
+                        AdSense Sidebar Ad
+                    </div>
+
+                    <!-- CTA Block -->
+                    <div class="bg-primary-900 rounded-xl p-6 text-white text-center shadow-lg">
+                        <h3 class="text-xl font-bold mb-2">Compare Best Rates</h3>
+                        <p class="text-primary-200 mb-6 text-sm">Don't overpay. Find lenders competing for your business
+                            today.</p>
+                        <a href="#"
+                            class="block w-full py-3 bg-white text-primary-900 font-bold rounded-lg hover:bg-primary-50 transition-colors">
+                            See Today's Rates
+                        </a>
+                    </div>
+                    <!-- Summary Card -->
+                    <div class="bg-white border md:block hidden border-slate-200 rounded-xl p-6 shadow-sm">
+                        <h3 class="font-bold text-slate-900 mb-4 border-b pb-2">Tools Menu</h3>
+                        <ul class="space-y-3 text-sm font-medium text-slate-600">
+                            <li><a href="/mortgage-calculator.html" class="flex items-center text-primary-600">
+                                    <span class="w-2 h-2 rounded-full bg-primary-600 mr-2"></span> Mortgage Calculator
+                                </a></li>
+                            <li><a href="/crypto-tax-calculator.html" class="hover:text-primary-600 flex items-center">
+                                    <span class="w-2 h-2 rounded-full bg-slate-300 mr-2"></span> Crypto Tax Estimator
+                                </a></li>
+                            <li><a href="/compound-interest.html" class="hover:text-primary-600 flex items-center">
+                                    <span class="w-2 h-2 rounded-full bg-slate-300 mr-2"></span> Compound Interest
+                                </a></li>
+                        </ul>
+                    </div>
+                </div>
+            </aside>
+
+        </div>
+    </div>
+
+    <!-- Footer Component -->
+    <footer class="bg-slate-900 text-slate-300 py-12 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="pt-8 border-t border-slate-800 text-center text-sm text-slate-500">
+                &copy; 2025 FinCalc Hub. All rights reserved. Not financial advice.
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

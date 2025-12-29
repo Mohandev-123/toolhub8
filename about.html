@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - FinCalc Hub</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-slate-50 font-sans text-slate-900">
+    <!-- Navbar -->
+    <nav class="bg-white border-b border-slate-200 sticky top-0 z-50">
+        <div class="container mx-auto px-4 h-16 flex items-center justify-between">
+            <a href="/" class="flex items-center gap-2">
+                <div
+                    class="w-8 h-8 bg-primary-600 rounded-lg flex items-center justify-center text-white font-bold text-xl">
+                    F</div>
+                <span class="font-bold text-xl tracking-tight text-slate-800">FinCalc<span
+                        class="text-primary-600">Hub</span></span>
+            </a>
+            <div class="hidden md:flex gap-6 text-sm font-medium text-slate-600">
+                <a href="/mortgage-calculator.html" class="hover:text-primary-600 transition-colors">Mortgage</a>
+                <a href="/crypto-tax-calculator.html" class="hover:text-primary-600 transition-colors">Crypto Tax</a>
+                <a href="/compound-interest.html" class="hover:text-primary-600 transition-colors">Compound Interest</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-4 py-12 max-w-4xl">
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-8 md:p-12">
+            <h1 class="text-3xl font-bold mb-6 text-slate-900 text-center">About FinCalc Hub</h1>
+            <div class="prose prose-slate max-w-none">
+                <p class="text-lg text-slate-600 mb-8 leading-relaxed">
+                    FinCalc Hub is dedicated to providing professional-grade financial tools that empower individuals to
+                    make smarter decisions with their money. Whether you're planning for your first home, managing a
+                    crypto portfolio, or building wealth for financial independence, we're here to help.
+                </p>
+
+                <div class="grid md:grid-cols-2 gap-8 my-12">
+                    <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                        <h3 class="font-bold text-slate-900 mb-2">Our Mission</h3>
+                        <p class="text-slate-600 text-sm">To simplify complex financial calculations and provide clear,
+                            actionable insights for everyone.</p>
+                    </div>
+                    <div class="p-6 bg-slate-50 rounded-xl border border-slate-100">
+                        <h3 class="font-bold text-slate-900 mb-2">Our Vision</h3>
+                        <p class="text-slate-600 text-sm">To become the web's most trusted source for financial planning
+                            tools and educational resources.</p>
+                    </div>
+                </div>
+
+                <h2 class="text-2xl font-bold text-slate-900 mt-12 mb-4">Why FinCalc Hub?</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start">
+                        <span class="text-primary-600 mr-3">✓</span>
+                        <span class="text-slate-700"><strong>Accuracy First:</strong> Our algorithms are rigorously
+                            tested to ensure precision in every calculation.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-primary-600 mr-3">✓</span>
+                        <span class="text-slate-700"><strong>Modern Interface:</strong> We believe financial tools
+                            should be beautiful and easy to use.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-primary-600 mr-3">✓</span>
+                        <span class="text-slate-700"><strong>Privacy Focused:</strong> We don't store your financial
+                            data. Your calculations stay private.</span>
+                    </li>
+                    <li class="flex items-start">
+                        <span class="text-primary-600 mr-3">✓</span>
+                        <span class="text-slate-700"><strong>Free Forever:</strong> Our core tools will always be
+                            accessible at no cost to you.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-300 py-12">
+        <div class="container mx-auto px-4 text-center">
+            <div class="pt-8 text-sm text-slate-500">
+                &copy; 2025 FinCalc Hub. All rights reserved.
+            </div>
+        </div>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
