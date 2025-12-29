@@ -1,5 +1,9 @@
 {
   "name": "crypto-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Mohandev-123/toolhub8.git"
+  },
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
